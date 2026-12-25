@@ -9,7 +9,7 @@ PUBLISH / UPDATE ON GITHUB
 3. Upload ALL extracted contents directly into the repository root.
 4. Keep the assets folder and its contents together.
 5. Commit the changes. GitHub Pages will publish the update.
-6. Open https://michael5-code.github.io/katete-girls-school-website-/
+6. Open https://zimbakate4-code.github.io/katete-girls-school-website-/
 
 IMPORTANT
 - Do not use file:///C:/... paths.
